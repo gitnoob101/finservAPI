@@ -1,6 +1,6 @@
 # FinserveAPI
 FinServe API: Intelligent Document Q&A
-FinServe API is a high-performance, intelligent Question-Answering system designed to understand and respond to complex queries about documents. Built with a sophisticated Retrieval-Augmented Generation (RAG) pipeline, this API can process PDFs, DOCX files, and emails, making it a versatile tool for extracting precise information from unstructured data.
+FinServe API is a high-performance, intelligent Question-Answering system designed to understand and respond to complex queries about documents. Built with a sophisticated Retrieval-Augmented Generation (RAG) pipeline, it can process PDFs, DOCX files, and emails, making it a versatile tool for extracting precise information from unstructured data. Conceived and developed by Akash Gupta and Shubham Verma as a collaborative effort for a hackathon, FinServe API embodies innovation, teamwork, and a passion for solving real-world challenges.
 
 This project was developed for a hackathon to showcase an advanced, production-ready RAG architecture deployed on a scalable, serverless platform.
 
